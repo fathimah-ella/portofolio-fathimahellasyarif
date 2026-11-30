@@ -549,10 +549,15 @@ export const achievementsSection = {
 export const publications = [
   {
     year: `2026`,
-    status: { id: `Accepted`, en: `Accepted` },
-    role: { id: `Penulis pertama`, en: `First author` },
+    status: { id: `Dipresentasikan`, en: `Presented` },
+    role: { id: `Penulis pertama & presenter`, en: `First author & presenter` },
     venue: `2026 2nd International Conference on Computer Sciences, Engineering, and Technology Innovation (ICoCSETI) · IEEE`,
     title: `Bird's Eye Chili Price Prediction Using a Spatio-Temporal Graph Convolutional Network Based on Inter-Market Price Correlation in Banyumas Regency`,
+    // File dibuka lewat preview layar penuh. Taruh di public/papers/ dengan nama huruf kecil persis seperti di bawah.
+    files: [
+      { file: `papers/authors-paper`, label: { id: `Sertifikat penulis`, en: `Author certificate` } },
+      { file: `papers/presenters-paper`, label: { id: `Sertifikat presenter`, en: `Presenter certificate` } },
+    ],
     links: [{ label: { id: `Paper`, en: `Paper` }, href: `` }],
   },
   {

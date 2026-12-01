@@ -73,7 +73,8 @@ const nav = () => `
 /* ---------- HERO ---------- */
 const hero_ = () => {
   const photo = findFile('images/profile');
-  const cv = findFile('CV_Fathimah_Ella_Syarif', ['pdf']);
+  const cvId = findFile('CV_Fathimah_Ella_Syarif', ['pdf']);
+  const cvEn = findFile('CV_Fathimah_Ella_Syarif_EN', ['pdf']) || cvId;
   return `
 <section class="hero" id="hero">
   <div class="container hero__grid">
@@ -88,7 +89,8 @@ const hero_ = () => {
       <div class="cta">
         <a class="btn btn--primary" href="#projects">${T(hero.ctaProjects)}</a>
         <a class="btn btn--ghost" href="#contact">${T(hero.ctaContact)}</a>
-        ${cv ? `<a class="btn btn--soft" href="${cv}" download>${T(hero.ctaCv)} ↓</a>` : ''}
+        ${cvId ? `<a class="btn btn--soft" data-l="id" href="${cvId}" download>${esc(hero.ctaCv.id)} ↓</a>
+        <a class="btn btn--soft" data-l="en" href="${cvEn}" download>${esc(hero.ctaCv.en)} ↓</a>` : ''}
       </div>
     </div>
     <div class="hero__art reveal">
